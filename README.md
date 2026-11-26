@@ -1,2 +1,75 @@
 # VerityNow
-A path-oriented transactional data store for collaboration between humans, applications, and AI. Architecture, design methodology, and research.
+
+### I Have Solved a Class of AI Problems Without Changing the AI Model
+
+Many of the problems we encounter with AI today may not be problems inherent to AI itself, but deficiencies in the underlying architecture through which humans, applications, and AI interact.
+
+VerityNow is an implemented, domain-agnostic, path-oriented transactional data store designed to provide a shared foundation for collaboration between humans, applications, and AI.
+
+## Architectural Foundation
+
+**Path has meaning. Everything is a blob.**
+
+VerityNow is built around a small set of architectural primitives:
+
+- Meaningful hierarchical paths
+- Immutable, content-addressed blobs
+- Append-only version history
+- Explicit transactions and atomic visibility
+- Database-enforced concurrency control
+- Intrinsic audit history and causal metadata
+- Generic interfaces independent of business domains
+
+AI is a participant, not the final authority.
+
+Rather than repeatedly developing specialized infrastructure for different business domains, VerityNow shifts much of the architectural effort toward path design, business invariants, and domain-specific policies.
+
+## Public Documentation
+
+The following documents introduce the architecture, its design methodology, and its broader implications.
+
+| Document | Description |
+|---|---|
+| [VerityNow](VerityNow_Public_Edition.pdf) | Architectural foundation, principles, and transactional guarantees. |
+| [Path-Centric Design Guide](path-centric-design-guide%20%281%29.docx) | A practical business example demonstrating the methodology and comparing it with conventional relational design. |
+| [Mini-WWW](Orthogonal_Truth_Substrate_and_AI_WWW_Complete_Guide-v3.pdf) | Shared truth and independent collaboration between humans, applications, and AI. |
+| [Invitation to Collaborate](VerityNow_Invitation_to_Collaborate_Public.docx) | Research, technical evaluation, collaboration, and partnership opportunities. |
+
+## Implementation Status
+
+VerityNow is not merely a conceptual proposal.
+
+A working implementation and demonstration applications already exist. The core Store implementation consists of approximately 10,500 lines of code.
+
+The implementation is not yet publicly released.
+
+## Research Opportunities
+
+VerityNow provides a foundation for investigating:
+
+- Persistent business context without repeated reconstruction
+- Independent collaboration between AI, applications, and humans
+- Experiential learning without modifying AI model weights
+- Architectural governance and accountability
+- Reduction of specialized infrastructure and agent orchestration complexity
+- Domain-agnostic transactional coordination
+
+These are opportunities for further investigation and independent evaluation.
+
+## Invitation to Collaborate
+
+My intention is to eventually establish VerityNow as an open-source foundation.
+
+I welcome independent evaluation, technical scrutiny, constructive criticism, and collaboration.
+
+I am also interested in engaging with researchers, software architects, database engineers, AI developers, and organizations interested in evaluating and supporting this work.
+
+Readers are encouraged to share these documents within their technical, academic, and professional communities for independent evaluation and discussion.
+
+## Copyright and Sharing
+
+Copyright © 2026 Rodel Viado. All rights reserved.
+
+Permission is granted to share and redistribute these public documents in their original, unmodified form, with attribution to the author.
+
+This permission does not extend to unpublished source code, confidential implementation materials, or other non-public intellectual property.
