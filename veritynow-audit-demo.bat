@@ -7,7 +7,7 @@ exit /b %errorlevel%
 $ErrorActionPreference='Stop'
 
 
-Please change xxx.xxx.xxx.xxx to the provided IP
+# Please change xxx.xxx.xxx.xxx to the provided IP
 $base=if($env:BASE_URL){$env:BASE_URL.TrimEnd('/')}else{'http://xxx.xxx.xxx.xxx'}
 $run=[guid]::NewGuid().ToString('N'); $workflow=$run; $root="/public-demo/concurrency/$run"
 
