@@ -1,6 +1,6 @@
 # VerityNow
 
-### I Have Solved a Class of AI Problems Without Changing the AI Model
+
 
 Many of the problems we encounter with AI today may not be problems inherent to AI itself, but deficiencies in the underlying architecture through which humans, applications, and AI interact.
 
