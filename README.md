@@ -24,6 +24,22 @@ AI is a participant, not the final authority.
 
 Rather than repeatedly developing specialized infrastructure for different business domains, VerityNow shifts much of the architectural effort toward path design, business invariants, and domain-specific policies.
 
+## Bring Your Own AI (BYOAI)
+
+**Bring your own AI. Share knowledge. Collaborate through a common truth substrate.**
+
+VerityNow enables independent AI systems, humans, and applications to discover, consume, and contribute knowledge through a shared, path-oriented transactional Store.
+
+AI participants can operate in separate environments, using different models and providers, without requiring a centralized AI orchestrator.
+
+![VerityNow Bring Your Own AI](byoai/VerityNow-BYOAI-Infographic.png)
+
+[Explore the illustrated BYOAI presentation (PDF)](byoai/VerityNow-BYOAI-Presentation.pdf)
+
+Shared knowledge consumption has been demonstrated with ChatGPT, Claude, and local Ollama models. Broader interoperability, reliability, and scalability remain subjects for continued evaluation.
+
+**AI is a participant, not the final authority.**
+
 ## Public Documentation
 
 The following documents introduce the architecture, its design methodology, and its broader implications.
