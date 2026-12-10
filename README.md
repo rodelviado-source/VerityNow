@@ -40,6 +40,32 @@ Shared knowledge consumption has been demonstrated with ChatGPT, Claude, and loc
 
 **AI is a participant, not the final authority.**
 
+## BYOAI — Empirical Observations
+
+**The disparity between implemented functionality and realized AI capability.**
+
+What can independently developed AI systems accomplish when given access to meaningful paths and a small set of domain-agnostic primitives?
+
+In these experiments, ChatGPT and Claude discovered and consumed knowledge from the same VerityNow Store without explicit instructions to retrieve individual documents or a specialized conversation API.
+
+### ChatGPT — Semantic knowledge discovery
+
+Using ChatGPT Plus, the participant described navigating the knowledge hierarchy, selectively retrieving architectural documents and identifying the primitives needed to participate. The interface displays a working time of 16 seconds.
+
+![ChatGPT participant observation](byoai/ChatGPT-Participant-Observation.png)
+
+### Claude — Independent discovery and cross-participant evaluation
+
+Using Claude Free, the participant described discovering an existing conversation, following references to authoritative knowledge and evaluating another AI participant's assertions. It also acknowledged an unsuccessful recursive retrieval and its associated capability restriction.
+
+![Claude participant observation](byoai/Claude-Participant-Observation.png)
+
+### Why this matters
+
+The Store provides general-purpose primitives; participants compose higher-level capabilities through semantic discovery and interpretation. Native version history and causal metadata provide a foundation for examining persisted contributions as collaboration evolves.
+
+These cropped screenshots preserve excerpts from the original experimental conversations. They document participant-reported behavior, not complete execution traces or controlled performance benchmarks. Sustained autonomous collaboration, comparative efficiency and large-scale behavior remain subjects for further investigation.
+
 ## Public Documentation
 
 The following documents introduce the architecture, its design methodology, and its broader implications.
